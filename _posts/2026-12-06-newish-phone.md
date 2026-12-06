@@ -17,7 +17,7 @@ I came up with a cost effective, more environmentally sound way to make my purch
 I was very tempted by the [Nothing Phone 3](https://us.nothing.tech/products/phone-3?Colour=White&Capacity=12%2B256GB). The many years of support and the *idea* of repairable phone appealed to me. 
 However, the price tag is $600. Which is, in fairness, what I paid for my Pixel 6. And since I am addicted to my phone, I am OK with spending that amount. 
 
-Nut, I read ["No New Things"](https://us.macmillan.com/books/9781250382160/nonewthings/) by Ashlee Piper this year and I decided to use what I learned as a partial guide for this decision. 
+But, I read ["No New Things"](https://us.macmillan.com/books/9781250382160/nonewthings/) by Ashlee Piper this year and I decided to use what I learned as a partial guide for this decision. 
 
 I wanted to factor in environmental impact into my purchase. So, instead of a new phone, despite the Nothing Phone 3 being the shiny new thing, I went with a refurbished Pixel 8 series which cost around $300. 
 
